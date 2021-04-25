@@ -1,3 +1,5 @@
+# Dokumentacja
+
 ## Expenses App
 
 ### Spis treści
