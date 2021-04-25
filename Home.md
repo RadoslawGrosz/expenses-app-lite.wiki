@@ -9,7 +9,6 @@
 3. Intrukcja
 4. Navigation Graph
 
-
 ### 1. Opis aplikacji
 
 Aplikacja pomaga w zarządzaniu wydatkami. Użytkownik po zalogowaniu się uzyskuje dostęp do listy swoich wydatków. Wydatki znajdujące się na liście można edytować, usuwać a także dodawać nowe. Aplikacja pozwala również na filtrowanie i sortowanie listy wydatków.
@@ -25,5 +24,5 @@ Aplikacja pomaga w zarządzaniu wydatkami. Użytkownik po zalogowaniu się uzysk
  
 #### Logowanie:
 Po wciśnięciu przycisku w prawym górnym rogu pojawi się formularz logowania, w którym należy podać poprawny login i hasło
-![]("C:\Users\radek\Desktop\expensesApp_001.PNG")
+![](/src/img/expensesApp_001.png)
 
