@@ -7,6 +7,7 @@
 1. Opis aplikacji
 2. Funkcjonalność i specyfikacja
 3. Instrukcja
+4. Graf nawigacji
 
 ## 1. Opis aplikacji
 
@@ -53,3 +54,8 @@ W celu usunięcia wybranego wydatku należy nacisnąć przycisk z ikonką kosza 
 ### Filtrowanie/sortowanie
 Za filtrowanie i sortowanie listy wydatków odpowiada górna część strony.
 ![Filtrowanie/sortowanie](https://github.com/RadoslawGrosz/expenses-app-lite/blob/master/src/img/expensesApp_006.PNG)
+
+
+## 3. Graf nawigacji
+
+![Nav-graph](https://github.com/RadoslawGrosz/expenses-app-lite/blob/master/src/img/nav_graph.PNG)
